@@ -52,4 +52,4 @@ The paid **Claude Code Commands Cookbook** has 30 commands, 5 CLAUDE.md template
 
 ## License
 
-MIT. Made by Tidy Byte Tools: https://tidybytetools.github.io
+MIT. Made by Tidy Byte Tools: https://tidybytetools.com
