@@ -1,5 +1,8 @@
 # Claude Code Commands (free sample)
 
+[![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/tidybytetools/claude-code-commands/blob/main/LICENSE)
+[![Tests](https://github.com/tidybytetools/claude-code-commands/actions/workflows/test.yml/badge.svg)](https://github.com/tidybytetools/claude-code-commands/actions/workflows/test.yml)
+
 8 commands for Claude Code, 1 CLAUDE.md template and the `.claude` folder map. Each command is a plain Markdown file that reads a read-only snapshot of your repo first, then follows a short numbered procedure.
 
 The 8 commands: `/explain-repo`, `/fix-failing-test`, `/review-diff`, `/commit-msg`, `/pr-description`, `/handoff`, `/scope-check`, `/undo-plan`.
